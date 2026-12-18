@@ -1,0 +1,14 @@
+# API Keys (keep real keys local only)
+AIFlashCardApp/Core/Utilities/APIKeys.swift
+
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+build/
+.build/

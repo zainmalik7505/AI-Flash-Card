@@ -1,0 +1,18 @@
+//
+//  APIKeys.swift
+//  AIFlashCardApp
+//
+//  Copy this file to AIFlashCardApp/Core/Utilities/APIKeys.swift
+//  and fill in your API keys. That file is gitignored.
+//
+
+import Foundation
+
+/// Centralized configuration for third-party AI provider API keys.
+enum APIKeys {
+    static let openRouter = "YOUR_OPENROUTER_API_KEY"
+    static let openAI     = "YOUR_OPENAI_API_KEY"
+    static let xAI        = "YOUR_XAI_API_KEY"
+    static let gemini     = "YOUR_GEMINI_API_KEY"
+    static let deepSeek   = "YOUR_DEEPSEEK_API_KEY"
+}
